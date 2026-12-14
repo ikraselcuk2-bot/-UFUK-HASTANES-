@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yeni Ufuk Üniversitesi Hastanesi | Kurumsal Tanıtım</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f5f9fa;--card:#fff;--ink:#10303b;--soft:#4b6670;--teal:#14476b;--on:#fff;--sun:#c62828;--line:#cfdfe3}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0c1d23;--card:#132a32;--ink:#e6f2f4;--soft:#a3bdc4;--teal:#8cc4ea;--on:#06252a;--line:#274650}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.15}
+h1{font-size:clamp(2.3rem,6vw,4.4rem);max-width:15ch}
+h2{font-size:clamp(1.6rem,3.5vw,2.3rem);margin-bottom:20px}
+.wrap{max-width:1080px;margin:auto;padding:0 22px}
+a{color:var(--teal)}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:14px 26px;padding-top:20px;padding-bottom:20px;align-items:center}
+nav strong{margin-right:auto;font-family:'Bricolage Grotesque',sans-serif;font-size:1.25rem}
+nav a{color:var(--ink);text-decoration:none}
+.hero{background:var(--teal);color:var(--on);padding:72px 0 80px;border-bottom:10px solid var(--sun)}
+.hero p{max-width:52ch;margin:22px 0 30px;font-size:1.15rem}
+.btn{display:inline-block;background:var(--sun);color:#2b2000;padding:13px 24px;border-radius:6px;font-weight:600;text-decoration:none}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:22px}
+.card p,.muted{color:var(--soft)}
+dl div{display:grid;grid-template-columns:minmax(150px,1fr) 3fr;gap:12px;padding:16px 0;border-top:1px solid var(--line)}
+dt{font-weight:600}
+.nums b{display:block;font:700 2.6rem 'Bricolage Grotesque',sans-serif;color:var(--teal)}
+footer{padding:30px 0;color:var(--soft);font-size:.95rem}
+@media(max-width:560px){dl div{grid-template-columns:1fr;gap:2px}}
+li{margin-bottom:12px}
+details{border-top:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600}
+.top{background:#0d2f49;font-size:.85rem}.top a,.menu a{color:#fff;text-decoration:none}.top .wrap{display:flex;gap:20px;justify-content:flex-end;padding-top:6px;padding-bottom:6px}
+.brand{display:flex;gap:14px;align-items:center;padding-top:16px;padding-bottom:16px;line-height:1.3}.brand strong{font-size:1.3rem}.logo{flex:none;width:54px;height:54px;border-radius:50%;background:#c62828;color:#fff;font:700 2rem/54px sans-serif;text-align:center}
+.menu{background:#14476b;position:sticky;top:0;z-index:5;border-bottom:4px solid #c62828}.menu .wrap{display:flex;overflow-x:auto;white-space:nowrap}.menu a{padding:13px 15px}.menu a:hover{background:#c62828}
+.slider{position:relative;height:clamp(340px,48vw,500px)}.slide{display:none;height:100%;background-size:cover;background-position:center;align-items:flex-end}.slide.on{display:flex}.slide>div{width:100%;background:rgba(10,35,55,.86);color:#fff;padding:18px max(22px,calc((100% - 1036px)/2)) 52px}.slide h1{font-size:clamp(1.5rem,4vw,2.6rem);max-width:none}
+.dots{position:absolute;bottom:12px;right:20px;display:flex;gap:8px}.dots button{width:32px;height:32px;border:0;border-radius:4px;background:#fff;color:#14476b;cursor:pointer}
+.quick{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));padding-top:24px}.quick a{background:var(--card);border:1px solid var(--line);border-top:4px solid #c62828;border-radius:6px;padding:16px;text-align:center;text-decoration:none;font-weight:600}.quick span{display:block;font-size:1.8rem}
+.news{padding:0;overflow:hidden}.news div{aspect-ratio:16/9;background-size:cover;background-position:center}.news h3,.news p{margin:12px 16px}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><a href="#">Anasayfa</a><a href="#iletisim">Telefon rehberi</a><a href="#yonetim">Personelimiz</a></div></div>
+<div class="wrap brand"><span class="logo">+</span><div><strong>Yeni Ufuk Üniversitesi Hastanesi</strong><br><small>Sağlık Uygulama ve Araştırma Merkezi</small></div></div>
+<nav class="menu"><div class="wrap"><a href="#hakkimizda">Hastanemiz</a><a href="#yonetim">Kurumsal</a><a href="#bolumler">Bölümler</a><a href="#birimler">Birimler</a><a href="#rehber">Hasta rehberi</a><a href="#kalite">Kalite</a><a href="#iletisim">Bize ulaşın</a></div></nav>
+<header class="slider"><div class="slide on" style="background-image:url('foto1.jpg'),url(&quot;data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20800%20450%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27%23cfe8f5%27/%3E%3Crect%20x%3D%270%27%20y%3D%27370%27%20width%3D%27800%27%20height%3D%2780%27%20fill%3D%27%237da96b%27/%3E%3Crect%20x%3D%27360%27%20y%3D%27140%27%20width%3D%27390%27%20height%3D%27230%27%20fill%3D%27%23fff%27/%3E%3Crect%20x%3D%27230%27%20y%3D%27210%27%20width%3D%27130%27%20height%3D%27160%27%20fill%3D%27%23e7edf2%27/%3E%3Crect%20x%3D%27380%27%20y%3D%27170%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27380%27%20y%3D%27230%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27380%27%20y%3D%27290%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27440%27%20y%3D%27170%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27440%27%20y%3D%27230%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27440%27%20y%3D%27290%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27500%27%20y%3D%27170%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27500%27%20y%3D%27230%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27500%27%20y%3D%27290%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27560%27%20y%3D%27170%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27560%27%20y%3D%27230%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27560%27%20y%3D%27290%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27620%27%20y%3D%27170%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27620%27%20y%3D%27230%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27620%27%20y%3D%27290%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27680%27%20y%3D%27170%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27680%27%20y%3D%27230%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27680%27%20y%3D%27290%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27262%27%20y%3D%27238%27%20width%3D%2766%27%20height%3D%2766%27%20fill%3D%27%23fff%27/%3E%3Crect%20x%3D%27285%27%20y%3D%27246%27%20width%3D%2720%27%20height%3D%2750%27%20fill%3D%27%23c62828%27/%3E%3Crect%20x%3D%27270%27%20y%3D%27261%27%20width%3D%2750%27%20height%3D%2720%27%20fill%3D%27%23c62828%27/%3E%3Crect%20x%3D%27520%27%20y%3D%27320%27%20width%3D%2770%27%20height%3D%2750%27%20fill%3D%27%231d4e75%27/%3E%3Ccircle%20cx%3D%27150%27%20cy%3D%27340%27%20r%3D%2745%27%20fill%3D%27%234f8a4a%27/%3E%3Crect%20x%3D%27144%27%20y%3D%27360%27%20width%3D%2712%27%20height%3D%2740%27%20fill%3D%27%236b4f34%27/%3E%3C/svg%3E&quot;)"><div><h1>Trakya’da sağlığınız için yanınızdayız</h1><p>Poliklinik, yataklı servis ve 7/24 acil hizmet.</p></div></div><div class="slide" style="background-image:url('foto2.jpg'),url(&quot;data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20800%20450%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27%23dcecef%27/%3E%3Ccircle%20cx%3D%27430%27%20cy%3D%27190%27%20r%3D%2742%27%20fill%3D%27%23d9a57c%27/%3E%3Cpath%20d%3D%27M345%20450Q350%20245%20430%20245T515%20450Z%27%20fill%3D%27%23fff%27/%3E%3Ccircle%20cx%3D%27590%27%20cy%3D%27190%27%20r%3D%2742%27%20fill%3D%27%23d9a57c%27/%3E%3Cpath%20d%3D%27M505%20450Q510%20245%20590%20245T675%20450Z%27%20fill%3D%27%232f8f8a%27/%3E%3Ccircle%20cx%3D%27730%27%20cy%3D%27190%27%20r%3D%2742%27%20fill%3D%27%23d9a57c%27/%3E%3Cpath%20d%3D%27M645%20450Q650%20245%20730%20245T815%20450Z%27%20fill%3D%27%23fff%27/%3E%3Crect%20x%3D%27418%27%20y%3D%27300%27%20width%3D%2724%27%20height%3D%2770%27%20fill%3D%27%23c62828%27/%3E%3Crect%20x%3D%27395%27%20y%3D%27323%27%20width%3D%2770%27%20height%3D%2724%27%20fill%3D%27%23c62828%27/%3E%3C/svg%3E&quot;)"><div><h1>Uzman kadro, ekip çalışması</h1><p>Dahili ve cerrahi bölümlerde bütüncül bakım.</p></div></div><div class="slide" style="background-image:url('foto3.jpg'),url(&quot;data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20800%20450%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27%23e4e9f4%27/%3E%3Crect%20x%3D%27300%27%20y%3D%27340%27%20width%3D%27500%27%20height%3D%2730%27%20fill%3D%27%231d4e75%27/%3E%3Cpath%20d%3D%27M420%20180v60l-45%20100h120l-45-100v-60z%27%20fill%3D%27%232f8f8a%27/%3E%3Cpath%20d%3D%27M560%20180v60l-45%20100h120l-45-100v-60z%27%20fill%3D%27%23c62828%27/%3E%3Cpath%20d%3D%27M680%20180v60l-45%20100h120l-45-100v-60z%27%20fill%3D%27%23e0a526%27/%3E%3C/svg%3E&quot;)"><div><h1>Tanıdan tedaviye tek merkez</h1><p>Laboratuvar ve görüntüleme birimleri bir arada.</p></div></div><div class="dots"><button aria-label="Slayt 1" onclick="go(0)">1</button><button aria-label="Slayt 2" onclick="go(1)">2</button><button aria-label="Slayt 3" onclick="go(2)">3</button></div></header>
+<div class="wrap quick"><a href="#rehber"><span>📅</span>Online randevu</a><a href="#rehber"><span>🧪</span>Laboratuvar sonuçları</a><a href="#bolumler"><span>🩺</span>Bölümlerimiz</a><a href="#sss"><span>🛏️</span>Ziyaretçi bilgileri</a><a href="#sss"><span>🤝</span>Anlaşmalı kurumlar</a><a href="#iletisim"><span>✉️</span>Öneri ve şikâyet</a></div>
+
+<main>
+<section><div class="wrap"><h2>Haberler</h2><div class="grid"><article class="card news"><div style="background-image:url('foto4.jpg'),url(&quot;data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20800%20450%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27%23dcecef%27/%3E%3Ccircle%20cx%3D%27430%27%20cy%3D%27190%27%20r%3D%2742%27%20fill%3D%27%23d9a57c%27/%3E%3Cpath%20d%3D%27M345%20450Q350%20245%20430%20245T515%20450Z%27%20fill%3D%27%23fff%27/%3E%3Ccircle%20cx%3D%27590%27%20cy%3D%27190%27%20r%3D%2742%27%20fill%3D%27%23d9a57c%27/%3E%3Cpath%20d%3D%27M505%20450Q510%20245%20590%20245T675%20450Z%27%20fill%3D%27%232f8f8a%27/%3E%3Ccircle%20cx%3D%27730%27%20cy%3D%27190%27%20r%3D%2742%27%20fill%3D%27%23d9a57c%27/%3E%3Cpath%20d%3D%27M645%20450Q650%20245%20730%20245T815%20450Z%27%20fill%3D%27%23fff%27/%3E%3Crect%20x%3D%27418%27%20y%3D%27300%27%20width%3D%2724%27%20height%3D%2770%27%20fill%3D%27%23c62828%27/%3E%3Crect%20x%3D%27395%27%20y%3D%27323%27%20width%3D%2770%27%20height%3D%2724%27%20fill%3D%27%23c62828%27/%3E%3C/svg%3E&quot;)"></div><h3>Kalp sağlığı bilgilendirme günü</h3><p>Soğuk havalarda dikkat edilmesi gerekenler anlatıldı.</p></article><article class="card news"><div style="background-image:url('foto5.jpg'),url(&quot;data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20800%20450%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27%23e4e9f4%27/%3E%3Crect%20x%3D%27300%27%20y%3D%27340%27%20width%3D%27500%27%20height%3D%2730%27%20fill%3D%27%231d4e75%27/%3E%3Cpath%20d%3D%27M420%20180v60l-45%20100h120l-45-100v-60z%27%20fill%3D%27%232f8f8a%27/%3E%3Cpath%20d%3D%27M560%20180v60l-45%20100h120l-45-100v-60z%27%20fill%3D%27%23c62828%27/%3E%3Cpath%20d%3D%27M680%20180v60l-45%20100h120l-45-100v-60z%27%20fill%3D%27%23e0a526%27/%3E%3C/svg%3E&quot;)"></div><h3>Laboratuvar hizmetlerinde yenilik</h3><p>Sonuç takibini kolaylaştıran düzenlemeler yapıldı.</p></article><article class="card news"><div style="background-image:url('foto6.jpg'),url(&quot;data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20800%20450%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Crect%20width%3D%27800%27%20height%3D%27450%27%20fill%3D%27%23cfe8f5%27/%3E%3Crect%20x%3D%270%27%20y%3D%27370%27%20width%3D%27800%27%20height%3D%2780%27%20fill%3D%27%237da96b%27/%3E%3Crect%20x%3D%27360%27%20y%3D%27140%27%20width%3D%27390%27%20height%3D%27230%27%20fill%3D%27%23fff%27/%3E%3Crect%20x%3D%27230%27%20y%3D%27210%27%20width%3D%27130%27%20height%3D%27160%27%20fill%3D%27%23e7edf2%27/%3E%3Crect%20x%3D%27380%27%20y%3D%27170%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27380%27%20y%3D%27230%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27380%27%20y%3D%27290%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27440%27%20y%3D%27170%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27440%27%20y%3D%27230%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27440%27%20y%3D%27290%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27500%27%20y%3D%27170%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27500%27%20y%3D%27230%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27500%27%20y%3D%27290%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27560%27%20y%3D%27170%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27560%27%20y%3D%27230%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27560%27%20y%3D%27290%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27620%27%20y%3D%27170%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27620%27%20y%3D%27230%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27620%27%20y%3D%27290%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27680%27%20y%3D%27170%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27680%27%20y%3D%27230%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27680%27%20y%3D%27290%27%20width%3D%2740%27%20height%3D%2732%27%20fill%3D%27%237fb5d6%27/%3E%3Crect%20x%3D%27262%27%20y%3D%27238%27%20width%3D%2766%27%20height%3D%2766%27%20fill%3D%27%23fff%27/%3E%3Crect%20x%3D%27285%27%20y%3D%27246%27%20width%3D%2720%27%20height%3D%2750%27%20fill%3D%27%23c62828%27/%3E%3Crect%20x%3D%27270%27%20y%3D%27261%27%20width%3D%2750%27%20height%3D%2720%27%20fill%3D%27%23c62828%27/%3E%3Crect%20x%3D%27520%27%20y%3D%27320%27%20width%3D%2770%27%20height%3D%2750%27%20fill%3D%27%231d4e75%27/%3E%3Ccircle%20cx%3D%27150%27%20cy%3D%27340%27%20r%3D%2745%27%20fill%3D%27%234f8a4a%27/%3E%3Crect%20x%3D%27144%27%20y%3D%27360%27%20width%3D%2712%27%20height%3D%2740%27%20fill%3D%27%236b4f34%27/%3E%3C/svg%3E&quot;)"></div><h3>Poliklinik girişi yenilendi</h3><p>Danışma ve yönlendirme alanı hastalar için düzenlendi.</p></article></div><h2 style="margin-top:44px">Duyurular ve etkinlikler</h2><dl><div><dt>10 Aralık</dt><dd>Hizmet içi eğitim programı açıklandı.</dd></div><div><dt>7 Aralık</dt><dd>Ziyaret saatleri hakkında bilgilendirme.</dd></div><div><dt>1 Aralık</dt><dd>Kan bağışı kampanyası düzenlenecek.</dd></div></dl></div></section>
+
+<section id="hakkimizda"><div class="wrap">
+  <h2>Hakkımızda</h2>
+  <p class="muted" style="max-width:68ch">Hastanemiz; poliklinik, yataklı servis, ameliyathane ve acil servis birimlerini tek çatı altında toplar. Uzman kadromuz ve idari ekibimiz, başvurudan taburculuğa kadar her adımın anlaşılır ve sorunsuz ilerlemesi için birlikte çalışır.</p>
+  <div class="grid nums" style="margin-top:34px">
+    <p><b>180</b>yatak kapasitesi</p><p><b>24</b>tıbbi bölüm</p><p><b>7/24</b>acil servis</p>
+  </div>
+</div></section>
+
+<section><div class="wrap grid">
+  <div class="card"><h3>Misyonumuz</h3><p>Bilimsel, güvenilir ve eşit sağlık hizmetini herkes için erişilebilir kılmak.</p></div>
+  <div class="card"><h3>Vizyonumuz</h3><p>Kalite ve hasta memnuniyetinde bölgesinde örnek gösterilen bir hastane olmak.</p></div>
+  <div class="card"><h3>Değerlerimiz</h3><p>Hasta güvenliği, mahremiyete saygı, şeffaflık, ekip çalışması ve sürekli gelişim.</p></div>
+</div></section>
+
+<section id="mesaj"><div class="wrap">
+<h2>Başhekimin mesajı</h2>
+<p style="max-width:68ch">Değerli hastalarımız, hastanemizde her başvuruyu bir sorumluluk olarak görüyoruz. Amacımız yalnızca tedavi etmek değil, süreci size açıkça anlatmak, sorularınızı dinlemek ve kendinizi güvende hissetmenizi sağlamaktır. Görüş ve önerileriniz çalışmalarımıza yön verir.</p><p class="muted" style="margin-top:14px">Prof. Dr. Ad Soyad, Başhekim</p>
+</div></section>
+
+<section id="yonetim"><div class="wrap">
+  <h2>İdari yapımız</h2>
+  <dl>
+    <div><dt>Başhekimlik</dt><dd>Tıbbi hizmetlerin planlanması, hekim kadrosunun koordinasyonu ve klinik kalite.</dd></div>
+    <div><dt>Hastane Müdürlüğü</dt><dd>İnsan kaynakları, mali işler, satın alma ve teknik hizmetlerin yönetimi.</dd></div>
+    <div><dt>Hemşirelik Hizmetleri</dt><dd>Bakım standartları, servis düzeni ve hemşire eğitimleri.</dd></div>
+    <div><dt>Kalite Birimi</dt><dd>Hasta güvenliği süreçleri, denetimler ve iyileştirme çalışmaları.</dd></div>
+    <div><dt>Hasta Hakları Birimi</dt><dd>Öneri, şikâyet ve memnuniyet bildirimlerinin takibi.</dd></div>
+  </dl>
+</div></section>
+
+<section id="bolumler"><div class="wrap">
+  <h2>Öne çıkan bölümler</h2>
+  <div class="grid">
+    <div class="card"><h3>Acil Servis</h3><p>Günün her saati ilk değerlendirme ve müdahale.</p></div>
+    <div class="card"><h3>Dahiliye</h3><p>Yetişkin hastalıklarında tanı, tedavi ve takip.</p></div>
+    <div class="card"><h3>Kardiyoloji</h3><p>Kalp ve damar sağlığına yönelik muayene ve tetkikler.</p></div>
+    <div class="card"><h3>Genel Cerrahi</h3><p>Planlı ve acil cerrahi işlemler.</p></div>
+    <div class="card"><h3>Kadın Hastalıkları ve Doğum</h3><p>Gebelik takibi, doğum ve kadın sağlığı.</p></div>
+    <div class="card"><h3>Çocuk Sağlığı</h3><p>Büyüme takibi, aşı ve çocuk hastalıkları.</p></div>
+  <div class="card"><h3>Ortopedi ve Travmatoloji</h3><p>Kemik, eklem ve kas yaralanmalarının tedavisi.</p></div><div class="card"><h3>Nöroloji</h3><p>Baş ağrısı, inme, epilepsi ve sinir sistemi hastalıkları.</p></div><div class="card"><h3>Göz Hastalıkları</h3><p>Görme muayenesi ve göz cerrahisi.</p></div><div class="card"><h3>Kulak Burun Boğaz</h3><p>İşitme, denge ve üst solunum yolu sorunları.</p></div><div class="card"><h3>Fizik Tedavi</h3><p>Ameliyat ve yaralanma sonrası rehabilitasyon.</p></div><div class="card"><h3>Psikiyatri</h3><p>Ruh sağlığı değerlendirmesi ve takibi.</p></div></div>
+</div></section>
+
+<section id="birimler"><div class="wrap">
+<h2>Tanı ve destek birimleri</h2>
+<dl><div><dt>Laboratuvar</dt><dd>Biyokimya, hematoloji ve mikrobiyoloji tetkikleri.</dd></div><div><dt>Görüntüleme</dt><dd>Röntgen, ultrason, tomografi ve MR.</dd></div><div><dt>Yoğun bakım</dt><dd>Kesintisiz izlem gerektiren hastalar için bakım.</dd></div><div><dt>Eczane</dt><dd>Yatan hastaların ilaç hazırlığı ve takibi.</dd></div></dl>
+</div></section>
+
+<section id="rehber"><div class="wrap">
+<h2>Hasta rehberi</h2>
+<ol style="padding-left:22px;max-width:68ch"><li><b>Randevu alın.</b> Telefonla veya danışma bankosundan bölümünüzü seçin.</li><li><b>Kayıt yaptırın.</b> Kimliğiniz ve varsa eski tetkiklerinizle randevudan 15 dakika önce gelin.</li><li><b>Muayene olun.</b> Kullandığınız ilaçları ve şikâyetlerinizi hekime aktarın.</li><li><b>Tetkik ve sonuç.</b> İstenen tetkikleri yaptırın, sonuçları hekiminizle değerlendirin.</li></ol>
+</div></section>
+
+<section id="kalite"><div class="wrap">
+<h2>Kalite ve hasta hakları</h2>
+<div class="grid"><div class="card"><h3>Hasta güvenliği</h3><p>Kimlik doğrulama, güvenli ilaç uygulaması ve enfeksiyon kontrolü.</p></div><div class="card"><h3>Mahremiyet</h3><p>Kişisel ve sağlık verileriniz ilgili mevzuata uygun korunur.</p></div><div class="card"><h3>Bilgilendirme</h3><p>Tedaviniz hakkında soru sorma ve onay verme hakkınız vardır.</p></div></div>
+</div></section>
+
+<section id="sss"><div class="wrap">
+<h2>Sık sorulan sorular</h2>
+<details><summary>Ziyaret saatleri nedir?</summary><p class="muted">Her gün 13.00–14.00 ve 19.00–20.00 saatleri arasındadır. Yoğun bakım için servisten bilgi alınız.</p></details><details><summary>Yanımda ne getirmeliyim?</summary><p class="muted">Kimlik, kullandığınız ilaçların listesi ve önceki tetkik sonuçlarınız.</p></details><details><summary>Anlaşmalı kurumlar hangileri?</summary><p class="muted">SGK ve özel sigorta anlaşmalarının güncel listesi için danışmaya başvurunuz.</p></details><details><summary>Refakatçi kalabilir mi?</summary><p class="muted">Hekim ve servis sorumlusunun uygun görmesi hâlinde bir refakatçi kalabilir.</p></details><details><summary>Şikâyetimi nereye iletebilirim?</summary><p class="muted">Hasta Hakları Birimine yüz yüze, telefonla veya e-postayla iletebilirsiniz.</p></details>
+</div></section>
+
+<section id="iletisim"><div class="wrap">
+  <h2>İletişim</h2>
+  <dl>
+    <div><dt>Adres</dt><dd>Örnek Mahallesi, Sağlık Caddesi No: 1, Şehir</dd></div>
+    <div><dt>Telefon</dt><dd>0 (000) 000 00 00</dd></div>
+    <div><dt>E-posta</dt><dd>bilgi@ornekhastane.com</dd></div>
+    <div><dt>Poliklinik saatleri</dt><dd>Hafta içi 08.00–17.00</dd></div>
+    <div><dt>Acil durumlarda</dt><dd><a href="tel:112">112 Acil Çağrı Merkezi</a></dd></div>
+  </dl>
+</div></section>
+</main>
+
+<footer class="wrap">© 2026 Yeni Ufuk Üniversitesi Hastanesi</footer>
+<script>
+let k=0;const sl=document.querySelectorAll('.slide');
+function go(n){sl[k].classList.remove('on');k=n;sl[k].classList.add('on')}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>go((k+1)%sl.length),6000);
+</script>
+</body>
+</html>
